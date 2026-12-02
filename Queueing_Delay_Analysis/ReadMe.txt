@@ -1,1 +1,1 @@
-
+A simulation-based analysis of queueing delays in shared networks, examining packet arrival rates, service rates, network congestion, throughput, and resource utilization under varying traffic conditions. An academic project developed as part of the course Computer Networks and Network Programming (25CS2208E) — Trimester 5, AY 2026–27.
